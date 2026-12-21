@@ -28,3 +28,11 @@ def test_cli_module_execution():
     assert sp.returncode == 0
     assert sp.stdout.strip() == get_title()
     assert sp.stderr == ""
+
+
+def test_cli_version_flag():
+    path = Path(sys.executable).with_name("my-mini-sim").resolve(strict=True)
+    sp = subprocess.run([str(path), "--version"], capture_output=True, text=True, check=False)
+    assert sp.returncode == 0
+    assert sp.stdout.strip() == "0.1.0"
+    assert sp.stderr == ""
