@@ -1,3 +1,5 @@
+first line
+
 # Project overview
 my-mini-sim is a small personal practice sandbox for learning Python packaging, filesystem layout and Git workflows.
 
@@ -11,3 +13,5 @@ running uv sync creates ./.venv/, installs the package and also dependencies fro
 
 ## How to run tests
 Tests live in ./tests/ and will be executed by uv run pytest in the future.
+
+last line
