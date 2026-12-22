@@ -15,3 +15,6 @@ running uv sync creates ./.venv/, installs the package and also dependencies fro
 Tests live in ./tests/ and will be executed by uv run pytest in the future.
 
 last line
+
+Fast-forward feature note.
+
