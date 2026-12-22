@@ -1,5 +1,4 @@
 from importlib.resources import files
-
 from my_mini_sim.models import get_title
 
 
