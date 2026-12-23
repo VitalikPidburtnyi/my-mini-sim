@@ -17,3 +17,5 @@ wheels/
 .idea/
 
 logs/
+
+.env
