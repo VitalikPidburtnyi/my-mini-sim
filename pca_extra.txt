@@ -1,1 +1,2 @@
 Local commit on PC-A.
+Line 2 from PC-B.
