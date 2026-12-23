@@ -1,1 +1,1 @@
-Local commit B.
+Line 1 updated on PC-B.
